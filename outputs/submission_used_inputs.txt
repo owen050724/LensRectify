@@ -1,0 +1,9 @@
+﻿..\data\captures\chessboard_003.png
+..\data\captures\chessboard_004.png
+..\data\captures\chessboard_005.png
+..\data\captures\chessboard_006.png
+..\data\captures\chessboard_007.png
+..\data\captures\chessboard_008.png
+..\data\captures\chessboard_009.png
+..\data\captures\chessboard_010.png
+
